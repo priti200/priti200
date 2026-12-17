@@ -1,100 +1,176 @@
+
 <h1 align="center">Hi 👋, I'm Priti Gupta</h1>
+
 <h3 align="center">
-Software Engineer | Full-Stack • Mobile • AI-Driven Applications
+AI Engineer & Researcher | Agentic AI • LLMs • AI Security
 </h3>
 
 ---
 
 ## 💫 About Me
 
-I’m a software engineer focused on building **scalable, user-centric applications** across web and mobile platforms.
+I'm an M.Tech student at Amrita Vishwa Vidyapeetham and an AI Intern at the School of Artificial Intelligence, Amrita, Faridabad.
 
-🔭 Currently building a **Smart Agriculture mobile application** designed to support modern farming workflows using real-time data and automation.  
-🌱 Strong foundation in **Data Structures & Algorithms (C++)**, with consistent problem-solving practice.  
-🧠 Experienced across **frontend, backend, databases, and UI/UX**, enabling true end-to-end product development.  
-💬 Comfortable discussing system design, APIs, databases, and clean code practices.  
+My interests lie at the intersection of **Artificial Intelligence, Cybersecurity, and Software Engineering**, with a focus on building intelligent, secure, and efficient AI systems.
 
-⚡ Outside of code, I enjoy dancing, humor, and exploring emerging tech stacks.
+- 🔭 Currently working on adaptive RAG systems and computer vision research.
+- 🧠 Exploring Agentic AI, multi-agent architectures, and LLM orchestration.
+- 🔐 Interested in AI Security, Zero-Trust Architecture, and secure AI systems.
+- ⚡ Passionate about efficient ML inference and scalable AI architectures.
+- 💻 Experienced in backend development, distributed systems, and full-stack applications.
+- 🌱 Continuously strengthening my knowledge of Data Structures, Algorithms, and System Design.
 
-📫 Reach me at: **geekpritigupta@gmail.com**
+📫 Reach me at **geekpritigupta@gmail.com**
+
+---
+
+## 🔬 Research Interests
+
+- Agentic AI & Multi-Agent Systems
+- Large Language Models & Generative AI
+- Retrieval-Augmented Generation (RAG)
+- AI Security & Secure Agent Architectures
+- Efficient AI & ML Inference
+- Computer Vision & Deep Learning
+- AI for Cybersecurity
+- Trustworthy and Explainable AI
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌱 Smart Agriculture Mobile Application
-**Flutter • Firebase • Scalable Architecture**
-- Built a mobile application to assist farmers with crop monitoring and smart decision-making
-- Implemented authentication, real-time database sync, and modular architecture
-- Designed for future integration with ML models and IoT sensors
+### 🔐 Zero-Trust Agentic AI Gateway
 
-### 🏥 HealthConnect – Telemedicine Platform
-**React • Django • REST APIs • PostgreSQL**
-- Developed a full-stack telemedicine system enabling secure patient–doctor interaction
-- Implemented appointment scheduling, authentication, and role-based access control
-- Focused on clean backend architecture and maintainable API design
+**Python • Agentic AI • LLMs • Zero-Trust Architecture**
 
-### 📄 TalkToYourDocument
-**Python • NLP • LLM Pipelines**
-- Built an AI-powered document analysis tool enabling conversational document querying
-- Implemented text chunking, embeddings, and response generation workflows
-- Optimized for accuracy, performance, and extensibility
+- Designed a secure gateway for multi-agent AI workflows.
+- Explored context-aware authorization and identity-based policy enforcement.
+- Implemented structured agent orchestration and memory management.
+
+### 🧠 Agentic Fraud Detection System
+
+**Python • Scikit-learn • LLMs • FastAPI**
+
+- Built a hybrid fraud detection framework combining rules, machine learning, and LLM reasoning.
+- Implemented Planner–Executor architecture and Human-in-the-Loop escalation.
+- Focused on explainable and context-aware decision-making.
+
+### 🛒 StoreOps-AI
+
+**Python • LangGraph • LangChain • FastAPI • ChromaDB**
+
+- Developed a multi-agent system for e-commerce operations.
+- Integrated intelligent tool calling, vector retrieval, and agent coordination.
+- Designed modular workflows for inventory, pricing, and operational decisions.
+
+[View Repository](https://github.com/priti200/StoreOps-AI)
+
+### 📄 Adaptive RAG Research
+
+**LLaMA • GPT-4o • RAG • Embeddings**
+
+- Contributed to research and implementation of adaptive chunking strategies.
+- Explored paragraph, semantic, and agentic chunking techniques.
+- Investigated RAG accuracy, computational cost, and cognitive complexity.
+
+### 🍱 Swasth Thali
+
+**PyTorch • GroundingDINO • SAM2 • DINOv2 • Computer Vision**
+
+- Contributing to an AI-powered food recognition and nutrition estimation system.
+- Exploring object detection, image segmentation, and embedding-based dish recognition.
+- Working with GPU-based computer vision pipelines and model evaluation.
+
+### 🏥 HealthConnect
+
+**Angular • Spring Boot • WebSocket • WebRTC • Generative AI**
+
+- Contributing to an intelligent telemedicine platform.
+- Integrating AI-assisted features, backend APIs, and real-time communication.
 
 ---
 
-## 💻 Tech Stack
+## 💻 Technical Skills
 
-**Languages**  
-C++, Java, Python, JavaScript  
+### Programming Languages
 
-**Frontend**  
-HTML, CSS, Bootstrap, React, Flutter  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Backend & APIs**  
-Django, REST APIs, Firebase  
+### Artificial Intelligence & Machine Learning
 
-**Databases**  
-MySQL, PostgreSQL  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
 
-**Tools & Platforms**  
-Git, GitHub, Linux, Figma  
+### Backend & Software Development
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+
+### Databases & Developer Tools
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-## 🧠 Engineering Focus
+## 📚 Publications
 
-- Clean, modular, and maintainable code
-- Backend architecture & API design
-- Data Structures & Algorithms (C++)
-- Version control and collaborative workflows
-- UI/UX thinking for developer-friendly products
+- **CrossEmbedUID** — ICCNT 2025 (Accepted)
+- **STAnomalyNet** — IATMSI 2026 (Published)
+
+---
+
+## 🏆 Achievements
+
+- Winner — OLabs Hackathon
+- Best Engineering Solution — NASA Space Apps Challenge
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=priti200&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=priti200&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🎯 Open to Opportunities
+
+- AI/ML Engineering
+- Applied AI Research
+- Generative AI & LLM Engineering
+- AI Security
+- Backend & Software Engineering
 
 ---
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/priti-gupta-554637255)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/eye_m_priti)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/priti200)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/priti-gupta-554637255)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priti200)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pritibrand.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:geekpritigupta@gmail.com)
 
 ---
 
-## 🏆 GitHub Highlights
-
-![](https://github-profile-trophy.vercel.app/?username=priti200&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-![](https://github-contributor-stats.vercel.app/api?username=priti200&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-## 📌 What I’m Looking For
-
-- Software Engineering Internships / Full-Time Roles  
-- Full-Stack, Backend, or AI-assisted Product Teams  
-- Environments focused on learning, scale, and real-world impact  
-
-👨‍💻 Explore my work here → [GitHub Repositories](https://github.com/priti200?tab=repositories)
-
----
-
-[![](https://visitcount.itsvg.in/api?id=priti200&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+Building intelligent systems with security, efficiency, and reliability in mind.
+</p>
